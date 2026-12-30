@@ -27,7 +27,7 @@ declare(strict_types=1);
 // echo $ar_day_name;
 
 
-$en_day_name = 'jan';
+$en_day_name = 'ja';
 
 $ar_day_name = match ($en_day_name) {
     'sat' => 'السبت',

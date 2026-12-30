@@ -10,6 +10,4 @@ $msg = match ($day) {
     'sat', 'fri' => 'Happy Weekend',
     default => 'Invalid day name'
 };
-
-
 echo $msg;
